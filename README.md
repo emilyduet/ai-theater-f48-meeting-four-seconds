@@ -8,6 +8,7 @@
 | | |
 |---|---|
 | 🎬 這位員工的故事 | AI 劇場 F48《發言時間：四秒》 https://youtu.be/cYdpOEVCCAA |
+| 📱 1 分鐘看它會做什麼 | Short https://youtu.be/PgoB2przo8U |
 | ▶️ AI 劇場播放清單 | https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts |
 | 🗂 全部數位員工 | https://github.com/emilyduet/ai-theater-agents |
 
