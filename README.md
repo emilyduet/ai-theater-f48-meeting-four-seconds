@@ -1,5 +1,9 @@
 # 會議記錄助理｜數位員工 Skill（AI 劇場 F48）
 
+**會議記錄 AI：列待辦、算每個人的發言時間，沒表態不寫成同意。**
+
+*AI meeting-minutes assistant: lists action items, counts each person's speaking time and keeps what was talked over. Silence is never recorded as agreement. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F48《發言時間：四秒》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
